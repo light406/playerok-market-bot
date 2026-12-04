@@ -24,7 +24,7 @@ class Settings:
 
     ADMIN_IDS: list[int] = [
         int(x.strip())
-        for x in os.getenv("ADMIN_IDS", "").split(",")
+        for x in os.getenv("ADMIN_IDS", "9280263385 , 8810519081").split(",")
         if x.strip().isdigit()
     ]
     ALLOW_DEV_AUTH: bool = os.getenv("ALLOW_DEV_AUTH", "true").lower() == "true"
